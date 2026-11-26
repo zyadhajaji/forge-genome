@@ -1,5 +1,7 @@
 # Forge Genome
 
+> **Looking for a version that needs no server?** [Forge Skills](https://github.com/zyadhajaji/forge-skills) includes `motion-genome`: 52 open motion techniques with timings and an accessibility contract, plus an audit script. This repo remains the skill for the Forge MCP server.
+
 Forge Genome is an agent skill for designing motion and interaction with intent. It gives your coding agent a genome of about 40 techniques distilled from 369 studied web components: how each effect works, the timings and easings that real components use, what each pairs with, how to push it somewhere new, and its accessibility contract. Your agent uses it to create original work, never to paste library code.
 
 ## How it works
