@@ -1,0 +1,18 @@
+{
+  "name": "forge-genome",
+  "description": "Design motion and interaction from a genome of 40 techniques distilled from 369 studied web components: invent signature effects, reverse engineer reference sites and audit UI for accessibility and motion safety.",
+  "owner": {
+    "name": "zyadhajaji"
+  },
+  "plugins": [
+    {
+      "name": "forge-genome",
+      "description": "Design motion and interaction from a genome of 40 techniques distilled from 369 studied web components: invent signature effects, reverse engineer reference sites and audit UI for accessibility and motion safety.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "zyadhajaji"
+      }
+    }
+  ]
+}
